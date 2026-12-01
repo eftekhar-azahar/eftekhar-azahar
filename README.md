@@ -18,7 +18,7 @@ Before that I spent nearly three years at **Wipro**, supporting **Grameenphone**
 | [sla-calculation-engine](https://github.com/eftekhar-azahar/sla-calculation-engine) | Calculates SLA compliance for incidents, service requests, changes and problems, with business hours, weekends, holidays and paused time; produces a monthly report | Python · pytest |
 | [sql-operations-toolkit](https://github.com/eftekhar-azahar/sql-operations-toolkit) | ITSM reporting schema with views and PL/pgSQL functions for SLA compliance, MTTR/MTBF, backlog ageing, breach risk and problem candidates | PostgreSQL · PL/pgSQL |
 | [bash-ops-scripts](https://github.com/eftekhar-azahar/bash-ops-scripts) | Health check, disk alert, service check, TLS certificate expiry check, log triage and verified backup rotation, using monitoring-style exit codes | Bash · ShellCheck |
-| [it-ops-documentation-templates](https://github.com/eftekhar-azahar/it-ops-documentation-templates) | Escalation matrix, incident, RCA, change request, SLA report, SOP, SR catalog and shift handover templates | Markdown |
+| [it-ops-documentation-templates](https://github.com/eftekhar-azahar/it-ops-documentation-templates) | Escalation matrix, incident, RCA, post-incident review, change request, SLA report, SOP, SR catalog, shift handover, DR runbook and capacity report templates, with an automated structure check in CI | Markdown · Python |
 | [fastapi-jwt-auth-project](https://github.com/eftekhar-azahar/fastapi-jwt-auth-project) | REST API with OAuth2 and JWT authentication | Python · FastAPI |
 
 ## Skills
